@@ -1,6 +1,6 @@
 <div align="center">
 
-# Towards Consistent and Controllable Image Synthesis for Face Editing
+# Towards Consistent and Controllable Image Synthesis for Identity-Preserving Face Editing
 
 
 Mengting Wei, Tuomas Varanka, Yante Li, Xingxun Jiang, Huai-Qian Khor, Guoying Zhao
@@ -9,11 +9,16 @@ Mengting Wei, Tuomas Varanka, Yante Li, Xingxun Jiang, Huai-Qian Khor, Guoying Z
 University of Oulu
 
 
-### [Paper](https://arxiv.org/abs/2502.02465)
+**Pattern Recognition, 2026**
+
+
+### [Paper](https://doi.org/10.1016/j.patcog.2026.114322) | [arXiv](https://arxiv.org/abs/2502.02465)
 
 </div>
 
 ## :mega: Updates
+
+[26/6/2026] Our paper has been published in *Pattern Recognition*.
 
 [6/2/2025] Inference code and pre-trained models are released.
 
@@ -116,6 +121,23 @@ python compute_renders.py --sor_path ./test_images/id1/sor.png --tar_path ./test
 ```
 
 5. Then do the inference using all the conditions generated.
+
+## Citation
+
+If you find this work useful for your research, please cite our paper:
+
+```bibtex
+@article{wei2026towards,
+  title     = {Towards Consistent and Controllable Image Synthesis for Identity-Preserving Face Editing},
+  author    = {Wei, Mengting and Varanka, Tuomas and Li, Yante and Jiang, Xingxun and Khor, Huai-Qian and Zhao, Guoying},
+  journal   = {Pattern Recognition},
+  volume    = {180},
+  pages     = {114322},
+  year      = {2026},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.patcog.2026.114322}
+}
+```
 
 ## Acknowledgements
 
